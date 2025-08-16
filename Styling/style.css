@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+text-align: center;
+font-family: "Mozilla Headline", sans-serif;
+background-image: linear-gradient(to right,#1a2a6c,#b21f1f,#fdbb2d);  
+padding: 20px 0;
+ }
+
+ nav a{
+   padding: 10px 20px;
+   text-decoration: none;
+   color: white;
+   margin: 0px 15px;
+   
+ }
+ nav a:hover {
+    background-color: rgba(255, 255, 255, 0.185);
+    
+ }
+ h1{
+    text-align: center;
+    padding: 10px 0px;
+  }
+
+  img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.card{
+    background-color: aquamarine;
+    width: 450px;
+    padding: 25px 50px;
+    display: inline-block ;
+    margin: 20px 10px;
+    justify-content: center;
+}
+
+.card h1{
+  background-color: red;
+}
+
+.parent{
+  display: flex;
+  justify-content: center;
+}
+
+
+button{
+    background-color: #b21f1f;
+    width: 150PX;
+    height:75PX;
+    
+}
+
+.signUpArea{
+  text-align: center;
+}
